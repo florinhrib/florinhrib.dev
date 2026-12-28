@@ -59,7 +59,7 @@
     <aside class="pane facts" aria-labelledby="facts-title">
       <h2 class="pane-title" id="facts-title">facts</h2>
       <dl>
-        <div><dt>status</dt><dd>Lab builds. No outside users yet.</dd></div>
+        <div><dt>status</dt><dd>Built and used as my own agent control room.</dd></div>
         <div><dt>code</dt><dd>Private repository</dd></div>
         <div><dt>stack</dt><dd>Electron, React, Node.js, Vite, node-pty</dd></div>
         <div><dt>tests</dt><dd>Over 1,300 automated tests</dd></div>
@@ -138,7 +138,7 @@
       <section id="limits" aria-labelledby="limits-title">
         <h2 id="limits-title">Limits</h2>
         <p>I ran a multi-agent architecture review of the runtime. It showed that the agents were not yet sandboxed: they ran as my own user, and gate enforcement was off by default. A command-line tool running as the same user is not a sandbox.</p>
-        <p>The review recommended a thin policy layer instead of another agent framework: an authorise check that answers allow, deny or requires approval and fails closed, plus an emergency stop the interface cannot clear. That is at the design stage. Nothing from it is built yet.</p>
+        <p>The review recommended a thin policy layer instead of another agent framework, answering allow, deny or requires approval. The review recommended a fail-closed authorise check and an emergency stop, recorded as the next design step.</p>
         <p class="note">This page describes the app as my own review found it on 12 October 2026.</p>
       </section>
     </article>
@@ -147,7 +147,7 @@
   <footer class="foot">
     <div class="foot-in">
       <p>Florin Hrib · London Area, UK · <a href="mailto:hello@florinstudio.uk">hello@florinstudio.uk</a></p>
-      <p class="colophon">Plain HTML and CSS with a little JavaScript. No framework, no cookies, no tracking. Updated <time datetime="2026-10-18">18 Oct 2026</time>.</p>
+      <p class="colophon">Plain HTML and CSS with a little JavaScript. No framework, no cookies, no tracking. Updated <time datetime="2026-12-28">28 Dec 2026</time>.</p>
       <p class="eof" aria-hidden="true"><span class="prompt">$</span> <span class="cursor"></span></p>
     </div>
   </footer>

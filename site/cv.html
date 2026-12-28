@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV · Florin Hrib</title>
-  <meta name="description" content="CV of Florin Hrib: technical founder building agent systems on Claude. Projects, experience, education and skills.">
+  <meta name="description" content="CV of Florin Hrib: AI systems builder delivering LLM agent systems, agentic automation and deployed web applications.">
   <link rel="canonical" href="https://florinhrib.dev/cv">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#0b1211" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f4ea" media="(prefers-color-scheme: light)">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="CV · Florin Hrib">
-  <meta property="og:description" content="Technical founder building agent systems on Claude.">
+  <meta property="og:description" content="AI systems builder delivering LLM agent systems, agentic automation and deployed web applications.">
   <meta property="og:url" content="https://florinhrib.dev/cv">
   <meta property="og:image" content="https://florinhrib.dev/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Florin Hrib, agent systems on Claude, with his illustrated portrait.">
+  <meta property="og:image:alt" content="Florin Hrib, AI systems builder, with his illustrated portrait.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icon-180.png">
@@ -48,7 +48,7 @@
         <header class="cv-head">
           <h1>Florin Hrib</h1>
           <p class="cv-contact">
-            <span>London Area, UK</span>
+            <span>London, United Kingdom</span>
             <a href="mailto:hello@florinstudio.uk">hello@florinstudio.uk</a>
             <a class="url-text" href="https://www.linkedin.com/in/florinhrib">linkedin.com/in/florinhrib</a>
             <a class="url-text" href="https://github.com/florinhrib">github.com/florinhrib</a>
@@ -58,40 +58,63 @@
         </header>
 
         <section aria-labelledby="cv-summary">
-          <h2 id="cv-summary">Summary</h2>
-          <p>Technical founder building agent systems on Claude: a control room for Claude Code agents, an MCP memory server, approval and review gates. BSc Computing student.</p>
+          <h2 id="cv-summary">Profile</h2>
+          <p>Technical founder and AI systems builder who takes rough briefs from non-technical business owners to working, deployed websites and web applications, shipping LLM agent systems, agentic automation workflows and voice-AI tools across Linux, macOS and cloud environments. I delivered a full-stack client website end-to-end, from brief to publication and handover, and I explain technical trade-offs to founders and business owners in plain English. I build at high velocity with frontier AI coding agents (Claude Code, OpenAI Codex, Grok), and I own the architecture, specifications, safety limits, evaluations, tests and human approval of external actions.</p>
         </section>
 
         <section aria-labelledby="cv-projects">
-          <h2 id="cv-projects">Projects</h2>
+          <h2 id="cv-projects">Selected AI &amp; Engineering Work (2025 to 2026)</h2>
+
           <div class="item">
-            <h3>Agent Floor: a control room for a team of AI agents</h3>
-            <p class="item-meta">Electron, React, Node.js · private repo<span class="screen-only"> · <a href="work/agent-floor.html">case study</a></span></p>
+            <h3>Client Website for a UK Home-Renovation Business</h3>
+            <p class="item-meta"><time datetime="2025-12">Dec 2025</time> to <time datetime="2026-05">May 2026</time> · React 18, TypeScript, Vite, Express, PostgreSQL (Drizzle ORM), Resend · Delivered client project</p>
             <ul>
-              <li>Built a desktop app running Claude Code, Codex and Grok agents as CLI sessions, reachable by phone; an agent can also get a Docker Linux desktop. Over 1,300 automated tests; releases ship with a rollback.</li>
-              <li>Fixed a context bug after a model switch: the persona and status card still named the old model, and the resumed Claude Code session replayed its first system prompt. Each turn now carries a "who is speaking" card built from the live roster, with the prompt snapshot off (lab build).</li>
-              <li>Added an approval gate for risky actions, then ran a multi-agent review showing the agents are not yet sandboxed (they run as the user; enforcement is off by default). It recommended a fail-closed authorise check and an emergency stop the UI cannot clear, not an agent framework. Design stage. No outside users yet.</li>
+              <li>Built and delivered a full-stack website end-to-end for a former UK home-renovation client: React 18 and TypeScript front end, Express and PostgreSQL back end, quote-request form stored in the database with email notification through Resend, project galleries, and pages prerendered for search engines with structured data (JSON-LD) and an llms.txt file for AI crawlers.</li>
+              <li>Published for the client and handed over with a written guide for the owner, plus responsive checks from 360 px to 1440 px wide.</li>
             </ul>
           </div>
+
           <div class="item">
-            <h3>mesh-memory: an MCP memory server for a fleet of agents</h3>
-            <p class="item-meta"><time datetime="2026-10">Oct 2026</time> · TypeScript, SQLite FTS5<span class="screen-only"> · <a href="work/mesh-memory.html">case study</a></span></p>
+            <h3>AI Agent Fleet &amp; AI-Mesh Shared Memory</h3>
+            <p class="item-meta"><time datetime="2026-06">Jun 2026</time> to present · TypeScript, MCP, SQLite FTS5, Git · private repo<span class="screen-only"> · <a href="work/mesh-memory.html">case study</a></span></p>
             <ul>
-              <li>MCP server giving agents across the fleet one keyword index over shared notes: token auth, gitleaks redaction before indexing, a recall@5 test set (9 of 10 at build), fixes from an independent security review.</li>
+              <li>Designed and built a Git knowledge bus and TypeScript MCP search server backed by SQLite FTS5 full-text search, used by 25 specialist agents across 6 domains, with verification built into how finished work is accepted.</li>
+              <li>Read-only local snapshots, token-authenticated memory search with secret redaction before indexing, evidence grades E0 to E4, and a completion check (verify-done.sh) that rejects weak claims. Since 24 Dec 2026, shared lessons merge only after a second AI confirms each entry and a script verifies each quoted proof against its source, with a hold switch to stop automatic merges. On 28 Dec 2026, shared memory rolled out across machines with backups, a read-only check and an undo path. Scored 9/10 recall@5 and closed findings from an independent security review.</li>
             </ul>
           </div>
+
           <div class="item">
-            <h3>ClipShot: open-source screenshot tool for Linux</h3>
+            <h3>Agent Floor: Multi-Agent Control Room &amp; Mobile Companion</h3>
+            <p class="item-meta">2026 · Electron, React, Docker containers, SwiftUI · private repos<span class="screen-only"> · <a href="work/agent-floor.html">case study</a></span></p>
+            <ul>
+              <li>Built and used as my own agent control room for supervising live CLI coding agents (Claude Code, Codex, Grok), with optional isolated Linux containers, allow-listed Telegram remote control and a SwiftUI iOS companion.</li>
+              <li>Backed by over 1,300 automated tests; every release ships with a rollback. Fixed a persona-replay bug across model switches and ran a multi-agent security review that recommended a fail-closed authorise check and an emergency stop, recorded as the next design step.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>Cost-Capped Agent Teams &amp; Client Media Workflow</h3>
+            <p class="item-meta"><time datetime="2026-07">Jul</time> to <time datetime="2026-10">Oct 2026</time> · Headless agent workers, prompt caching, LLM-as-judge rubric</p>
+            <ul>
+              <li>Built a headless worker harness sharing one cached prompt with per-task model routing and a spend ledger (94% prompt-cache hit rate on relaunch; escape tests blocked out-of-folder writes, SSH key reads and network calls).</li>
+              <li>Designed and dry-run tested an owner-approved AI content workflow for a former UK trades client, with an LLM judge and owner approval before anything would be published. A 13-agent security study also flagged a missing process boundary around mail credentials.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>FlowType: Hybrid Local-GPU &amp; Cloud Voice-to-Prompt Dictation</h3>
+            <p class="item-meta"><time datetime="2026-05">May</time> to <time datetime="2026-12">Dec 2026</time> (v1.15.2, 25 Dec 2026) · Python, faster-whisper, local GPU, LLM post-processing</p>
+            <ul>
+              <li>Resident local-GPU speech daemon with remote GPU offloading, circuit-breaker failover to cloud models, and LLM prompt restructuring. v1.15.2 added a shared personal dictionary across machines and an update prompt offering Install, Skip or Later.</li>
+              <li>Cut 3-second clip latency 27x (3.53s CPU to 0.13s on RTX 3080), with pre-cloud secret masking, an output verifier, a $2/day spend cap and OS keyring storage.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>ClipShot: Linux Screenshot &amp; OCR Utility</h3>
             <p class="item-meta"><time datetime="2026-06">Jun 2026</time> · Python, GTK4 · <a class="url-text" href="https://github.com/florinhrib/clipshot">github.com/florinhrib/clipshot</a> · MIT licence</p>
             <ul>
-              <li>Wayland-first capture tool with OCR, an annotation editor, a clipboard daemon run as a systemd user service, an optional GNOME Shell extension and a distro-aware installer. Core modules are tested headless with pytest.</li>
-            </ul>
-          </div>
-          <div class="item">
-            <h3>Client-photo workflow for a former UK trades client</h3>
-            <p class="item-meta"><time datetime="2026-07">Jul 2026</time> · Python, headless Claude (claude -p)</p>
-            <ul>
-              <li>Six-stage workflow turning job photos into draft social posts, gated by a separate Claude judge (rubric and hard-fail rules) and human approval. Dry-run tested; never went live, and the client relationship ended.</li>
+              <li>Wayland-first capture tool with annotation, pinning, OCR, a clipboard daemon run as a systemd user service and a distro-aware installer; live-verified on Linux Wayland with 43 passing headless automated tests.</li>
             </ul>
           </div>
         </section>
@@ -99,20 +122,34 @@
         <section class="cv-keep" aria-labelledby="cv-experience">
           <h2 id="cv-experience">Experience</h2>
           <div class="item">
-            <h3>Founder, Florin Studio (self-employed), London Area, UK</h3>
-            <p class="item-meta"><time datetime="2025-04">Apr 2025</time> - present</p>
+            <h3>Founder, Florin Studio (UK Sole Trader), London, UK</h3>
+            <p class="item-meta"><time datetime="2025-04">Apr 2025</time> to present · <a class="url-text" href="https://florinstudio.uk/">florinstudio.uk</a></p>
             <ul>
-              <li>One-person studio building websites and AI agent systems on Claude; built the studio site in React and Vite.</li>
-              <li>Runs research teams of Claude Code sub-agents: researchers and adversarial reviewers, with cited sources. In a 13-agent email-gateway study, all six reviewers found the same flaw: no process boundary between agent and mail credentials.</li>
-              <li>Designed and ran a cost-capped agent team: headless claude -p workers share one cached prompt (94% cache hit on a test relaunch) with a cost ledger. Escape test: commands could not write outside their folder, read SSH keys or reach the network.</li>
-              <li>Runs a macOS and Linux fleet on Tailscale (Docker, systemd, launchd); keeps secrets out of code and config.</li>
+              <li>Run a one-person technical studio shipping and deploying websites, local SEO, Google Business Profile optimisation and custom AI automation for UK small businesses. Built and deployed florinstudio.uk: React and Vite front end on Netlify, Supabase database and login, admin dashboard, blog, and serverless functions for contact enquiries and an AI assistant chat.</li>
+              <li>Own client delivery end-to-end: delivered the published full-stack website described above with a written handover, and designed and dry-run tested an owner-approved AI content workflow for a former UK trades client.</li>
             </ul>
           </div>
           <div class="item">
-            <h3>Founder, PlatterJoy, UK</h3>
-            <p class="item-meta"><time datetime="2025-01">Jan 2025</time> - <time datetime="2026-10">Oct 2026</time></p>
+            <h3>Catering project, PlatterJoy, UK</h3>
+            <p class="item-meta"><time datetime="2025-01">Jan 2025</time> to <time datetime="2026-10">Oct 2026</time></p>
             <ul>
-              <li>Founded and ran a catering business making charcuterie and grazing platters for private and corporate events. Built its website and online ordering. Wound down to focus on the studio.</li>
+              <li>Supplied charcuterie and grazing platters for private and corporate events, then set the project aside to focus on software and AI engineering.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h3>Earlier Technical Career (IT, Networking &amp; Telecommunications)</h3>
+            <p class="item-meta">2002 to 2011</p>
+            <ul>
+              <li>Freelance Systems Technician (2010 to 2011): macOS, Windows and Linux administration, hardware repair, backups, remote support and wired/wireless networking.</li>
+              <li>Hardware &amp; Network Support Lead (2009 to 2010): led a server and workstation infrastructure upgrade covering permissions, security, helpdesk supervision and staff training.</li>
+              <li>ISP Technician, then Supervisor (2004 to 2007): deployed internet, voice and TV services; supervised 3 to 5 technician teams and organised support operations and daily reporting.</li>
+              <li>Help Engineer, Telecommunications (2002 to 2004): network maintenance and hardware/software fault resolution.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h3>Other Employment: Chef &amp; Kitchen Leadership (Earlier Career), UK</h3>
+            <ul>
+              <li>Led kitchen sections under high-pressure service deadlines, managing team coordination, operational reliability and compliance alongside self-funded technology work and university study.</li>
             </ul>
           </div>
         </section>
@@ -121,19 +158,34 @@
           <h2 id="cv-education">Education</h2>
           <div class="item">
             <h3>BSc (Hons) Computing, University of Central Lancashire (UCLan London)</h3>
-            <p class="item-meta"><time datetime="2026-05">May 2026</time> - 2029 (expected)</p>
+            <p class="item-meta"><time datetime="2026-05">May 2026</time> to 2029 (expected)</p>
+            <ul>
+              <li>Computing Principles (CPP_2605): 95/100 exam result (Jul 2026). Current modules: Computer Programming (CMP_2609) and Database Design and Implementation (DDI_2609).</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h3>University Study in Electro-Mechanics</h3>
+            <p class="item-meta">1999 to 2002</p>
+          </div>
+          <div class="item">
+            <h3>Professional Certificate in Electronics Assembly, Debugging &amp; Automation</h3>
+            <p class="item-meta">1996 to 1999</p>
           </div>
         </section>
 
         <section class="cv-keep" aria-labelledby="cv-skills">
-          <h2 id="cv-skills">Skills</h2>
+          <h2 id="cv-skills">Technical Skills</h2>
           <dl>
-            <dt>AI and agents</dt>
-            <dd>Claude Code, sub-agents, agent skills, MCP servers, prompt caching, LLM-as-judge gates</dd>
-            <dt>Languages and frameworks</dt>
-            <dd>TypeScript, JavaScript, Python, Bash, React, Node.js, Electron, Vite, SQLite, pytest</dd>
-            <dt>Infrastructure</dt>
-            <dd>Linux (Debian, Fedora), macOS, Docker, systemd, launchd, Tailscale, Git</dd>
+            <dt>AI &amp; agents</dt>
+            <dd>Frontier AI coding agents (Claude Code, OpenAI Codex, Grok), agentic workflows, MCP servers (TypeScript), multi-agent orchestration, prompt caching, LLM-as-judge and recall@k evaluation gates, local inference, speech-to-text (faster-whisper)</dd>
+            <dt>Safety &amp; testing</dt>
+            <dd>Human-in-the-loop approval gates, destructive-command hooks, secret scanning (gitleaks), OS keyring storage, evidence grading and completion checks, adversarial agent reviews, rollback-capable releases, circuit-breaker failover, spend caps, pytest</dd>
+            <dt>Languages &amp; web</dt>
+            <dd>Python, TypeScript, JavaScript, Bash, Swift (SwiftUI), React, Next.js, Node.js, Vite, Tailwind CSS, Electron, Express, SQLite (FTS5), PostgreSQL (Drizzle ORM), SQL, HTML/CSS, Playwright</dd>
+            <dt>Systems &amp; infra</dt>
+            <dd>Linux (Debian, Fedora, Ubuntu), macOS, Docker, systemd, Tailscale, Cloudflare Access and Tunnels, Netlify, Cloudflare, Replit, SSH hardening, Syncthing, Git, Telegram bot gateways</dd>
+            <dt>Languages</dt>
+            <dd>English (fluent), Romanian (native), Greek (C1), Italian (B2 to C1)</dd>
           </dl>
         </section>
       </article>
@@ -142,8 +194,8 @@
 
   <footer class="foot">
     <div class="foot-in">
-      <p>Florin Hrib · London Area, UK · <a href="mailto:hello@florinstudio.uk">hello@florinstudio.uk</a></p>
-      <p class="colophon">Plain HTML and CSS with a little JavaScript. No framework, no cookies, no tracking. Updated <time datetime="2026-10-18">18 Oct 2026</time>.</p>
+      <p>Florin Hrib · London, United Kingdom · <a href="mailto:hello@florinstudio.uk">hello@florinstudio.uk</a></p>
+      <p class="colophon">Plain HTML and CSS with a little JavaScript. No framework, no cookies, no tracking. Updated <time datetime="2026-12-28">28 Dec 2026</time>.</p>
       <p class="eof" aria-hidden="true"><span class="prompt">$</span> <span class="cursor"></span></p>
     </div>
   </footer>
