@@ -10,3 +10,20 @@
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: same-origin
   X-Frame-Options: DENY
+
+# Content types. Files uploaded through the API without a MIME type are served with no
+# Content-Type, and with nosniff browsers then show HTML as raw source. Set them explicitly.
+/
+  Content-Type: text/html; charset=utf-8
+/cv
+  Content-Type: text/html; charset=utf-8
+/work
+  Content-Type: text/html; charset=utf-8
+/work/*
+  Content-Type: text/html; charset=utf-8
+/404.html
+  Content-Type: text/html; charset=utf-8
+/*.css
+  Content-Type: text/css; charset=utf-8
+/*.js
+  Content-Type: text/javascript; charset=utf-8
